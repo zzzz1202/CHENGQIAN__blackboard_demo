@@ -1,0 +1,32 @@
+$import:
+  Statement: Statement
+
+$define:
+  Board:
+    $union:
+      - $ref: Clear
+      - $ref: Title
+      - $ref: LeftSide
+      - $ref: RightSide
+      - $ref: Resize
+
+  Clear:
+    Clear:
+      $enum:
+        - left
+        - right
+        - all
+
+  Title:
+    Title: string
+
+  LeftSide:
+    LeftSide:
+      $ref: Statement.Statements
+
+  RightSide:
+    RightSide:
+      $ref: Statement.Statements
+
+  Resize:
+    Resize: number

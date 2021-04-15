@@ -1,0 +1,14 @@
+$define:
+  Stack:
+    $union:
+      - $ref: Push
+      - $ref: Pop
+
+  Push:
+    Push: string
+
+  Pop:
+    Pop:
+      $union:
+        - string
+        - null

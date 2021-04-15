@@ -1,0 +1,34 @@
+$import:
+  Item: Item
+  Act: Act
+  Statement: Statement
+
+$define:
+  Talk:
+    $union:
+      - $ref: Say
+      - $ref: Reply
+      - $ref: Together
+
+  Say:
+    Say: string
+
+  Reply:
+    Reply:
+      id: string
+      question: string
+      options:
+        $array:
+          case: string
+          then?:
+            $ref: Statement.Statements
+
+  Together:
+    Together:
+      $intersection:
+        - Say: string
+        - $union:
+            - $ref: Item.Item
+            - $ref: Act.Write
+            - $ref: Act.Draw
+            - $ref: Act.Video

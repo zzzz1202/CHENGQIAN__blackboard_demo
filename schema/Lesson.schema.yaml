@@ -1,0 +1,7 @@
+$import:
+  Statement: Statement
+
+$dict:
+  $union:
+    - $ref: Statement.Statements
+    - any

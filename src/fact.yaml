@@ -1,0 +1,26 @@
+$schema: Lesson
+
+main:
+  - Push: 5
+  - Call: fact
+  - Pop: result
+  - Write: ${result}
+
+fact:
+  - Call: dup
+  - Pop: n
+  - Match:
+      - case: 0
+        then:
+          - Push: 1
+      - case:
+        then:
+          - Push: ${n}
+          - Call: dec
+          - Call: fact
+          - Push: ${n}
+          - Call: mul
+
+  - Pop: result
+  - Write: ${result}
+  - Return: ${result}

@@ -1,0 +1,34 @@
+$import:
+  Statement: Statement
+
+$define:
+  Control:
+    $union:
+      - $ref: Match
+      - $ref: Tag
+      - $ref: Call
+      - $ref: Label
+      - $ref: Goto
+      - $ref: Return
+
+  Match:
+    匹配 / Match:
+      $array:
+        case: any
+        then?:
+          $ref: Statement.Statements
+
+  Tag:
+    Tag: string
+
+  Call:
+    Call: string
+
+  Label:
+    Label: string
+
+  Goto:
+    Goto: string
+
+  Return:
+    Return: any

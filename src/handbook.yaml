@@ -1,0 +1,119 @@
+$schema: Lesson
+
+main:
+  - Together:
+      Say: blackboard 的语句分成 5 类，分别是 Act, Board, Talk, Item, Control
+      Write: $Katex{ Stmt = \begin{cases} Act \\ Board \\ Talk \\ Item \\ Control   \end{cases}}
+
+  - Call: Act
+  - Call: Board
+  - Call: Talk
+  - Call: Item
+  - Call: Control
+
+Act:
+  - Together:
+      Say: 第一类 Act 有 5 种， 分别是 Write, Draw, Video, Radio
+      Write: $Katex{ Act = \begin{cases} Write \\ Draw \\ Video \\ Radio \end{cases}}
+
+  - Write: (要写的内容)
+  - Draw: (图片的 URL)
+  - Video: (视频的 URL)
+  - Radio:
+      id: one
+      question: 1+1=
+      options:
+        - case: 2
+          then:
+            - Write: 对了
+        - case: 3
+          then:
+            - Write: 不对
+
+Board:
+  - Together:
+      Say: 第二类 Board 有 5 种， 分别是 Clear, Title, Resize, LeftSide, RightSide
+      Write: $Katex{ Board = \begin{cases} Clear \\ Title \\ Resize \\ LeftSide \\ RightSide \end{cases}}
+  # RightSide 把要写的内容写在右边， LeftSide 写在左边
+  - RightSide:
+      - Write: right
+      - Draw: url
+      - LeftSide:
+          - Write: left
+          - Draw: url
+
+  # 清除黑板右边， Clear: left清除左边， Clear: all清除全部
+  - Clear: right
+
+  - Title: (设置新的标题)
+
+  # 设置左边占70%
+  - Resize: 70
+
+  # 设置右边占70%
+  - RightSide:
+      - Resize: 70
+
+  - Resize: 50
+
+Talk:
+  - Together:
+      Say: 第三类 Talk 有 3 种， 分别是 Say, Reply, Together
+      Write: $Katex{ Talk = \begin{cases} Say \\ Reply \\ Together  \end{cases}}
+
+  - Say: (要说的话)
+
+  # 学员选择回答分支
+  - Reply:
+      id: A_B
+      question: 1+1=
+      options:
+        - case: 2
+          then:
+            - Write: 对了
+        - case: 3
+          then:
+            - Write: 不对
+
+  # 一边说话，一边做其它动作(可以包括Item类, Write, Draw, Video)
+  - Together:
+      Say: 一边说话
+      Write: 一边写字
+
+Item:
+  - Together:
+      Say: 第四类  有 4 种， 分别是 Define, Modify, Pointing, Remove
+      Write: $Katex{ Item = \begin{cases}  Define \\ Modify \\ Pointing \\ Remove \end{cases}}
+
+  # 给 Write, Draw, Video 的内容定义 id
+  - Define:
+      id: aaa
+      Write: xxxxxx
+
+  # 修改 Write, Draw, Video 的内容
+  - Modify:
+      id: aaa
+      Write: yyyyyy
+
+  # 高亮一个内容
+  - Pointing: aaa
+
+  # 删除一个内容
+  - Remove: aaa
+
+Control:
+  - Together:
+      Say: 第五类 Control 有 3 种， 分别是 Label, Goto, Call
+      Write: $Katex{ Control = \begin{cases} Label \\ Goto \\ Call \end{cases}}
+
+  # Label 定义标签， Goto 跳到标签
+  - Goto: z
+  - Write: 不可达
+  - Label: z
+  - Write: zzzzzzzz
+
+  # Call 调用函数
+  - Call: f
+
+f:
+  - Write: 调用了 f

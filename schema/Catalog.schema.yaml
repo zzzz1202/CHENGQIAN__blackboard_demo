@@ -1,0 +1,10 @@
+book_name: string
+
+chapter:
+  $array: string
+
+appendix?:
+  $array: string
+
+macros?:
+  $array: string

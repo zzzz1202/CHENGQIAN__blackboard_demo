@@ -1,0 +1,32 @@
+$import:
+  Statement: Statement
+
+$define:
+  Act:
+    $union:
+      - $ref: Write
+      - $ref: Draw
+      - $ref: Video
+      - $ref: Radio
+
+  Write:
+    Write: string
+
+  Draw:
+    Draw: string
+
+  Video:
+    Video: string
+
+  Iframe:
+    Iframe: string
+
+  Radio:
+    Radio:
+      id: string
+      question: string
+      options:
+        $array:
+          case: string
+          then?:
+            $ref: Statement.Statements
