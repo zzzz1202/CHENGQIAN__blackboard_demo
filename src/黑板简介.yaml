@@ -69,6 +69,7 @@ main:
   - LeftSide:
       - Write: 🤖 使用右边功能块，就能把我左右两边按照50%切分。
       - Radio:
+          id: xx
           question: 🤖 你觉得如果我要变成一整块，不切分了。那么这个代码中的数字应该写成什么呢？
           options:
             - case: 100
