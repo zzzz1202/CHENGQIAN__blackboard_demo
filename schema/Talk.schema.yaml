@@ -25,10 +25,4 @@ $define:
 
   Together:
     Together:
-      $intersection:
-        - Say: string
-        - $union:
-            - $ref: Item.Item
-            - $ref: Act.Write
-            - $ref: Act.Draw
-            - $ref: Act.Video
+      $ref: Statement.Statements

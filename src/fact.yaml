@@ -16,10 +16,10 @@ fact:
       - case:
         then:
           - Push: ${n}
-          - Call: dec
+          - Call: "--"
           - Call: fact
           - Push: ${n}
-          - Call: mul
+          - Call: "*"
 
   - Pop: result
   - Write: ${result}

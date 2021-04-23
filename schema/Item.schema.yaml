@@ -4,29 +4,8 @@ $import:
 $define:
   Item:
     $union:
-      - $ref: Define
-      - $ref: Modify
       - $ref: Pointing
       - $ref: Remove
-
-  Define:
-    Define:
-      $intersection:
-        - id: string
-        - $union:
-            - $ref: Act.Write
-            - $ref: Act.Draw
-            - $ref: Act.Video
-            - $ref: Act.Radio
-
-  Modify:
-    Modify:
-      $intersection:
-        - id: string
-        - $union:
-            - $ref: Act.Write
-            - $ref: Act.Draw
-            - $ref: Act.Video
 
   Pointing:
     Pointing:

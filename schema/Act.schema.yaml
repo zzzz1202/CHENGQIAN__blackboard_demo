@@ -10,16 +10,33 @@ $define:
       - $ref: Radio
 
   Write:
-    Write: string
+    Write:
+      $union:
+        - string
+        - value: string
+          id?: string
+          style?: string
 
   Draw:
-    Draw: string
+    Draw:
+      $union:
+        - string
+        - value: string
+          id?: string
 
   Video:
-    Video: string
+    Video:
+      $union:
+        - string
+        - value: string
+          id?: string
 
   Iframe:
-    Iframe: string
+    Iframe:
+      $union:
+        - string
+        - value: string
+          id?: string
 
   Radio:
     Radio:
