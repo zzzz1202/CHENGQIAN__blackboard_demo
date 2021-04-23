@@ -39,6 +39,10 @@ main:
       - Write: 🤖 如果你想在这里写字。你只需要敲右边👉代码。
   - RightSide:
       - Draw: https://res.pandateacher.com/2U8WD89W1617931845350.png
+      - Write:
+          style: border
+          value: "- Write: 如果你想在这里写字。你只需要敲右边👉代码。"
+
   - LeftSide:
       - Write: 🤖 如果你想要出现一张图，比如👇这样。
       - Draw: https://res.pandateacher.com/VMMM6YI31617600889741.png
