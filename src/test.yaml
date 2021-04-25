@@ -5,14 +5,21 @@ import:
 
 init:
   - Title: 测试
-  - Resize: 100
   - Say: 开课了
 
+n: 1
+
 main:
-  - Write: xxxxxxxxx
-  - Write:
-      style: border
-      value: |
-        - Write:
-             id: yyy
-             value: yyyyyyyyy
+  - Write: aaaaa
+  - Together:
+      - LeftSide:
+          - Write: bbbb
+          - Write: bbbb
+      - RightSide:
+          - Write: cccc
+          - Write: cccc
+      - Say: ddddd
+      - Push: 5
+      - Pop: n
+
+  - Write: ${n}

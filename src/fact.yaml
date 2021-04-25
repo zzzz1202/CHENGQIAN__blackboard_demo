@@ -3,6 +3,7 @@ $schema: Lesson
 main:
   - Push: 5
   - Call: fact
+
   - Pop: result
   - Write: ${result}
 

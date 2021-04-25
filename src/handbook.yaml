@@ -23,10 +23,6 @@ Act:
       id: x
       value: xxxx
 
-  - Write:
-      id: x
-      value: zzzzz
-
   - Draw: (图片的 URL)
   - Video: (视频的 URL)
   - Radio:
@@ -92,13 +88,17 @@ Talk:
 
 Item:
   - Together:
-      - Say: 第四类  有 2 种， 分别是 Pointing, Remove
-      - Write: $Katex{ Item = \begin{cases}   Pointing \\ Remove \end{cases}}
+      - Say: 第四类  有 3 种， 分别是 Modify, Pointing, Remove
+      - Write: $Katex{ Item = \begin{cases} Modify \\  Pointing \\ Remove \end{cases}}
 
   # 给 Write, Draw, Video 的内容定义 id
   - Write:
       id: aaa
       value: xxxxxx
+
+  - Modify:
+      id: aaa
+      value: yyyyy
 
   # 高亮一个内容
   - Pointing: aaa

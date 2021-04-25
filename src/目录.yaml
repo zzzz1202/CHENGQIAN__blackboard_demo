@@ -3,8 +3,8 @@ $schema: Catalog
 book_name: 测试
 
 chapter:
-  - 黑板简介
   - handbook
   - test
   - flow
   - fact
+  - 黑板简介
