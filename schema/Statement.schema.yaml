@@ -4,7 +4,7 @@ $import:
   Act: Act
   Talk: Talk
   Board: Board
-  Stack: Stack
+  Value: Value
 
 $define:
   Statement:
@@ -14,7 +14,7 @@ $define:
       - $ref: Act.Act
       - $ref: Talk.Talk
       - $ref: Board.Board
-      - $ref: Stack.Stack
+      - $ref: Value.Value
 
   Statements:
     $array:

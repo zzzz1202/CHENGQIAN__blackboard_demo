@@ -1,5 +1,5 @@
 $define:
-  Stack:
+  Value:
     $union:
       - $ref: Push
       - $ref: Pop
@@ -12,3 +12,9 @@ $define:
       $union:
         - string
         - null
+
+  Define:
+    Define: string
+
+  PopTo:
+    PopTo: string
