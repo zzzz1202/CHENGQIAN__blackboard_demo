@@ -38,7 +38,6 @@ main:
   - LeftSide:
       - Write: 🤖 如果你想在这里写字。你只需要敲右边👉代码。
   - RightSide:
-      - Draw: https://res.pandateacher.com/2U8WD89W1617931845350.png
       - Write:
           style: border
           value: "- Write: 如果你想在这里写字。你只需要敲右边👉代码。"
@@ -48,7 +47,9 @@ main:
       - Draw: https://res.pandateacher.com/VMMM6YI31617600889741.png
       - Write: 🤖 你需要敲右边右边代码。
   - RightSide:
-      - Draw: https://res.pandateacher.com/AAJOSPK81617932005856.png
+      - Write:
+          style: border
+          value: "- Draw: https://res.pandateacher.com/VMMM6YI31617600889741.png"
 
   - Resize: 70
   - LeftSide:
@@ -70,7 +71,10 @@ main:
       - Write: 🤖 现在你看到的我是分成了均等的两块黑板。
       - Write: 🤖 这个怎么实现的呢？请看右边👉
   - RightSide:
-      - Draw: https://res.pandateacher.com/46LK96UD1617934933318.png
+      - Write:
+          style: border
+          value: "- Resize: 50"
+
   - LeftSide:
       - Write: 🤖 使用右边功能块，就能把我左右两边按照50%切分。
       - Radio:
@@ -90,7 +94,11 @@ main:
   - Resize: 70
   - LeftSide:
       - Write: 🤖 哈哈，你看我现在大小又改变了。我只是这样改了一下数字。
-      - Draw: https://res.pandateacher.com/DUPHFP2R1617935363967.png
+
+      - Write:
+          style: border
+          value: "- Resize: 70"
+
       - Write: 🤖 所以你可以任意调整数字，改变我的面积比例。
       - Write: 🤖 你一定会想，线下真实的黑板还有的一些功能我是不是也有呢？比如说擦除、更改、或强调某个字。
       - Write: 🤖 不要着急，我马上给你介绍。在Board功能块中就有擦除功能。
@@ -101,7 +109,10 @@ main:
   - Write: 🤖 嘿！我刚做了什么，让刚才左边的内容都不见了。
   - Write: 🤖 我使用了Board功能块的子功能——Clear。请看右边👉
   - RightSide:
-      - Draw: https://res.pandateacher.com/VBTDHOP81617936184101.png
+      - Write:
+          style: border
+          value: "- Clear: left"
+
   - LeftSide:
       - Write: 🤖 刚刚只是要擦除左边黑板，如果你想擦除所有及擦除右边黑板，应该怎么写呢？
       - Draw: https://res.pandateacher.com/3FO8PAKG1617936869953.png
@@ -114,15 +125,16 @@ main:
   - Resize: 100
   - LeftSide:
       - Write: 🤖 关于Board功能我就介绍完了，小结一下吧！
-  #  - Define:
-  #      id: aaa
-  #      Write: 调整黑板大小，使用Resize子功能。
-  #  - Modify:
-  #      id: aaa
-  #      Write: 擦除黑板内容，使用Clear子功能。
-  #  - Modify:
-  #      id: aaa
-  #      Write: 左右编辑，使用LestSide与RightSide两个子功能。
+
+  - Write:
+      id: aaa
+      value: 调整黑板大小，使用Resize子功能。
+  - Modify:
+      id: aaa
+      value: 擦除黑板内容，使用Clear子功能。
+  - Modify:
+      id: aaa
+      value: 左右编辑，使用LeftSide与RightSide两个子功能。
 
   - LeftSide:
       - Write: 🤖 再来看看一张图。
@@ -138,9 +150,9 @@ main:
   - LeftSide:
       - Write: 🤖 我想要高亮这句话。
 
-      # - Define:
-      #     id: bbb
-      #     Write: 🤖 我想要高亮这句话。
+      - Write:
+          id: bbb
+          value: 🤖 我想要高亮这句话。
       - Pointing: bbb
 
   - Write: 🤖 我是如何实现的呢，请看右边代码👉
@@ -148,19 +160,19 @@ main:
   - Resize: 50
   - RightSide:
       - Draw: https://res.pandateacher.com/8SRI4OQT1617939730331.png
-  #  - LeftSide:
-  #      - Write: 🤖 其中Define是定义，不论是在高亮、还是改变某个内容都需要用上。
-  #      - Write: 🤖 接下来我来展示一下改变某个内容吧！
-  #
-  #      - Define:
-  #          id: ccc
-  #          Write: 👶🏻 1+1=3
-  #      - Modify:
-  #          id: ccc
-  #          Write: 👶🏻 1+1=2
-  #      - Modify:
-  #          id: ccc
-  #          Write: 👧🏻 1+1+1=3
+  - LeftSide:
+      - Write: 🤖 其中Define是定义，不论是在高亮、还是改变某个内容都需要用上。
+      - Write: 🤖 接下来我来展示一下改变某个内容吧！
+
+      - Write:
+          id: ccc
+          value: 👶🏻 1+1=3
+      - Modify:
+          id: ccc
+          value: 👶🏻 1+1=2
+      - Modify:
+          id: ccc
+          value: 👧🏻 1+1+1=3
 
   - LeftSide:
       - Write: 🤖 刚刚这个功能怎么实现的呢？请看右边代码👉
