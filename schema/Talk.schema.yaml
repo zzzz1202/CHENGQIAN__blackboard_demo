@@ -11,15 +11,15 @@ $define:
       - $ref: Together
 
   Say:
-    Say: string
+    Say: any
 
   Reply:
     Reply:
       id: string
-      question: string
+      question: any
       options:
         $array:
-          case: string
+          case: any
           then?:
             $ref: Statement.Statements
 

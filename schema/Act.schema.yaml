@@ -12,8 +12,8 @@ $define:
   Write:
     Write:
       $union:
-        - string
-        - value: string
+        - any
+        - value: any
           id?: string
           style?: string
 
@@ -41,9 +41,9 @@ $define:
   Radio:
     Radio:
       id: string
-      question: string
+      question: any
       options:
         $array:
-          case: string
+          case: any
           then?:
             $ref: Statement.Statements

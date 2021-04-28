@@ -4,4 +4,8 @@ $import:
 $dict:
   $union:
     - $ref: Statement.Statements
-    - any
+    - $dict: string
+    - string
+    - number
+    - boolean
+    - null

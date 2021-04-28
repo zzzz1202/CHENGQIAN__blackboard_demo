@@ -10,6 +10,7 @@ $define:
       - $ref: Label
       - $ref: Goto
       - $ref: Return
+      - $ref: Nop
 
   Match:
     匹配 / Match:
@@ -32,3 +33,6 @@ $define:
 
   Return:
     Return: any
+
+  Nop:
+    Nop:
