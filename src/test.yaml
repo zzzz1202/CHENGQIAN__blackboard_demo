@@ -3,5 +3,6 @@ $schema: Lesson
 
 
 main:
+  - Title: 标题
   - Write: aaaaa
   - Say: xxxx
