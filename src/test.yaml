@@ -3,5 +3,5 @@ $schema: Lesson
 
 
 main:
-  - Write: $Katex{\frac{1}{4}}
+  - Write: $Katex{\begin{pmatrix} {1} \\ {0} \end{pmatrix}}
     
