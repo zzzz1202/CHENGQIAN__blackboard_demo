@@ -3,6 +3,5 @@ $schema: Lesson
 
 
 main:
-  - Title: 标题
-  - Write: aaaaa
-  - Say: xxxx
+  - Write: $Katex{\qubit{\sqrtFrac{1}{4}}{\sqrtFrac{3}{4}}}
+    
