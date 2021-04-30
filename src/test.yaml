@@ -3,5 +3,5 @@ $schema: Lesson
 
 
 main:
-  - Write: $Katex{\sqrtFrac{1}{4}}
+  - Write: $Katex{\frac{1}{4}}
     
