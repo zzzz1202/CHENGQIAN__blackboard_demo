@@ -23,8 +23,8 @@ Act:
       id: x
       value: xxxx
 
-  - Draw: (图片的 URL)
-  - Video: (视频的 URL)
+  - Draw: https://res.pandateacher.com/cfxy-19-2019626204216.png
+  - Video: https://player.bilibili.com/player.html?aid=842447938&bvid=BV1g54y1C7qf&cid=243781191&page=1
   - Radio:
       id: one
       question: 1+1=
