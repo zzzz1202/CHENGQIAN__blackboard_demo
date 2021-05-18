@@ -98,7 +98,7 @@ Item:
 
   - Modify:
       id: aaa
-      value: yyyyy
+      value: 重点看这里!
 
   # 高亮一个内容
   - Pointing: aaa
