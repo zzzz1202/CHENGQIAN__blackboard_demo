@@ -43,10 +43,10 @@ Board:
   # RightSide 把要写的内容写在右边， LeftSide 写在左边
   - RightSide:
       - Write: right
-      - Draw: url
+      - Draw: https://res.pandateacher.com/DRPJ6J4Q1621318422454.png
       - LeftSide:
           - Write: left
-          - Draw: url
+          - Draw: https://res.pandateacher.com/DRPJ6J4Q1621318422454.png
 
   # 清除黑板右边， Clear: left清除左边， Clear: all清除全部
   - Clear: right
