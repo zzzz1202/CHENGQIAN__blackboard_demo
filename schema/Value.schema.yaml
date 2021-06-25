@@ -3,6 +3,8 @@ $define:
     $union:
       - $ref: Push
       - $ref: Pop
+      - $ref: Define
+      - $ref: PopTo
 
   Push:
     Push: any
