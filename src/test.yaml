@@ -1,7 +1,4 @@
 $schema: Lesson
 
-
-
 main:
-  - Write: $Katex{\begin{pmatrix} {1} \\ {0} \end{pmatrix}}
-    
+  - Write: $Katex \begin{pmatrix} {1} \\ {0} \end{pmatrix}

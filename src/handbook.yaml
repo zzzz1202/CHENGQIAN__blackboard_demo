@@ -3,7 +3,7 @@ $schema: Lesson
 main:
   - Together:
       - Say: blackboard 的语句分成 5 类，分别是 Act, Board, Talk, Item, Control
-      - Write: $Katex{ Stmt = \begin{cases} Act \\ Board \\ Talk \\ Item \\ Control   \end{cases}}
+      - Write: $Katex Stmt = \begin{cases} Act \\ Board \\ Talk \\ Item \\ Control   \end{cases}
 
   - Call: Act
   - Call: Board
@@ -14,7 +14,7 @@ main:
 Act:
   - Together:
       - Say: 第一类 Act 有 5 种， 分别是 Write, Draw, Video, Radio
-      - Write: $Katex{ Act = \begin{cases} Write \\ Draw \\ Video \\ Radio \end{cases}}
+      - Write: $Katex Act = \begin{cases} Write \\ Draw \\ Video \\ Radio \end{cases}
 
   - Write: (要写的内容)
 
@@ -39,7 +39,7 @@ Act:
 Board:
   - Together:
       - Say: 第二类 Board 有 5 种， 分别是 Clear, Title, Resize, LeftSide, RightSide
-      - Write: $Katex{ Board = \begin{cases} Clear \\ Title \\ Resize \\ LeftSide \\ RightSide \end{cases}}
+      - Write: $Katex Board = \begin{cases} Clear \\ Title \\ Resize \\ LeftSide \\ RightSide \end{cases}
 
   # 设置左边占70%
   - Resize: 70
@@ -68,7 +68,7 @@ Board:
 Talk:
   - Together:
       - Say: 第三类 Talk 有 3 种， 分别是 Say, Reply, Together
-      - Write: $Katex{ Talk = \begin{cases} Say \\ Reply \\ Together  \end{cases}}
+      - Write: $Katex Talk = \begin{cases} Say \\ Reply \\ Together  \end{cases}
 
   - Say: (要说的话)
 
@@ -92,7 +92,7 @@ Talk:
 Item:
   - Together:
       - Say: 第四类  有 3 种， 分别是 Modify, Pointing, Remove
-      - Write: $Katex{ Item = \begin{cases} Modify \\  Pointing \\ Remove \end{cases}}
+      - Write: $Katex Item = \begin{cases} Modify \\  Pointing \\ Remove \end{cases}
 
   # 给 Write, Draw, Video 的内容定义 id
   - Write:
@@ -112,7 +112,7 @@ Item:
 Control:
   - Together:
       - Say: 第五类 Control 有 3 种， 分别是 Label, Goto, Call
-      - Write: $Katex{ Control = \begin{cases} Label \\ Goto \\ Call \end{cases}}
+      - Write: $Katex Control = \begin{cases} Label \\ Goto \\ Call \end{cases}
 
   # Label 定义标签， Goto 跳到标签
   - Goto: z
