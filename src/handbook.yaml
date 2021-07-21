@@ -3,7 +3,8 @@ $schema: Lesson
 main:
   - Together:
       - Say: blackboard 的语句分成 5 类，分别是 Act, Board, Talk, Item, Control
-      - Write: $Katex Stmt = \begin{cases} Act \\ Board \\ Talk \\ Item \\ Control   \end{cases}
+      - Write:
+          text: $Katex Stmt = \begin{cases} Act \\ Board \\ Talk \\ Item \\ Control   \end{cases}
 
   - Call: Act
   - Call: Board
@@ -14,32 +15,40 @@ main:
 Act:
   - Together:
       - Say: 第一类 Act 有 5 种， 分别是 Write, Draw, Video, Radio
-      - Write: $Katex Act = \begin{cases} Write \\ Draw \\ Video \\ Radio \end{cases}
+      - Write:
+          text: $Katex Act = \begin{cases} Write \\ Draw \\ Video \\ Radio \end{cases}
 
-  - Write: (要写的内容)
+  - Write:
+      text: (要写的内容)
 
   # Write， Draw, Video, Radio 都可以带 id 进行修改，高亮，删除
   - Write:
       id: x
-      value: xxxx
+      text: xxxx
 
-  - Draw: https://res.pandateacher.com/cfxy-19-2019626204216.png
-  - Video: https://res.pandateacher.com/1Q9ZSWCT1621318980448.21
+  - Draw:
+      url: https://res.pandateacher.com/cfxy-19-2019626204216.png
+  - Video:
+      url: https://res.pandateacher.com/1Q9ZSWCT1621318980448.21
+
   - Radio:
       id: one
-      question: 1+1=
+      question: "1+1="
       options:
-        - case: 2
+        - case: "2"
           then:
-            - Write: 对了
-        - case: 3
+            - Write:
+                text: 对了
+        - case: "3"
           then:
-            - Write: 不对
+            - Write:
+                text: 不对
 
 Board:
   - Together:
       - Say: 第二类 Board 有 5 种， 分别是 Clear, Title, Resize, LeftSide, RightSide
-      - Write: $Katex Board = \begin{cases} Clear \\ Title \\ Resize \\ LeftSide \\ RightSide \end{cases}
+      - Write:
+          text: $Katex Board = \begin{cases} Clear \\ Title \\ Resize \\ LeftSide \\ RightSide \end{cases}
 
   # 设置左边占70%
   - Resize: 70
@@ -51,24 +60,29 @@ Board:
   - Resize: 50
 
   # RightSide 把要写的内容写在右边， LeftSide 写在左边
+
   - RightSide:
-      - Write: right
-      - Draw: https://res.pandateacher.com/DRPJ6J4Q1621318422454.png
+      - Write:
+          text: right
+      - Draw:
+          url: https://res.pandateacher.com/cfxy-19-2019626204216.png
+
       - LeftSide:
-          - Write: left
-          - Draw: https://res.pandateacher.com/DRPJ6J4Q1621318422454.png
+          - Write:
+              text: left
+          - Draw:
+              url: https://res.pandateacher.com/cfxy-19-2019626204216.png
 
   # 清除黑板右边， Clear: left清除左边， Clear: all清除全部
   - Clear: right
-
   - Resize: 100
 
   - Title: (设置新的标题)
-
 Talk:
   - Together:
       - Say: 第三类 Talk 有 3 种， 分别是 Say, Reply, Together
-      - Write: $Katex Talk = \begin{cases} Say \\ Reply \\ Together  \end{cases}
+      - Write:
+          text: $Katex Talk = \begin{cases} Say \\ Reply \\ Together  \end{cases}
 
   - Say: (要说的话)
 
@@ -77,31 +91,35 @@ Talk:
       id: A_B
       question: 1+1=
       options:
-        - case: 2
+        - case: "2"
           then:
-            - Write: 对了
-        - case: 3
+            - Write:
+                text: 对了
+        - case: "3"
           then:
-            - Write: 不对
+            - Write:
+                text: 不对
 
   # 同时做多个动作(可以包括 Say, Act类 和 Item类)
   - Together:
       - Say: 一边说话
-      - Write: 一边写字
+      - Write:
+          text: 一边写字
 
 Item:
   - Together:
       - Say: 第四类  有 3 种， 分别是 Modify, Pointing, Remove
-      - Write: $Katex Item = \begin{cases} Modify \\  Pointing \\ Remove \end{cases}
+      - Write:
+          text: $Katex Item = \begin{cases} Modify \\  Pointing \\ Remove \end{cases}
 
   # 给 Write, Draw, Video 的内容定义 id
   - Write:
       id: aaa
-      value: xxxxxx
+      text: xxxxxx
 
   - Modify:
       id: aaa
-      value: 重点看这里!
+      text: yyyyy
 
   # 高亮一个内容
   - Pointing: aaa
@@ -112,16 +130,26 @@ Item:
 Control:
   - Together:
       - Say: 第五类 Control 有 3 种， 分别是 Label, Goto, Call
-      - Write: $Katex Control = \begin{cases} Label \\ Goto \\ Call \end{cases}
+      - Write:
+          text: $Katex Control = \begin{cases} Label \\ Goto \\ Call \end{cases}
 
   # Label 定义标签， Goto 跳到标签
   - Goto: z
-  - Write: 不可达
+  - Write:
+      text: 不可达
   - Label: z
-  - Write: zzzzzzzz
+  - Write:
+      text: zzzzzzzz
 
   # Call 调用函数
   - Call: f
 
 f:
-  - Write: 调用了 f
+  - Write:
+      text: 调用了 f
+
+Value:
+  - Push: 5
+  - Pop: n
+  - Define: m
+  - PopTo: m

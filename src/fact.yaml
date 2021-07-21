@@ -3,10 +3,9 @@ $schema: Lesson
 main:
   - Push: 5
   - Call: fact
-
   - Pop: result
-  - Write: ${result}
-
+  - Write:
+      text: ${result}
 fact:
   - Call: dup
   - Pop: n
@@ -23,5 +22,6 @@ fact:
           - Call: "*"
 
   - Pop: result
-  - Write: ${result}
+  - Write:
+      text: ${result}
   - Return: ${result}

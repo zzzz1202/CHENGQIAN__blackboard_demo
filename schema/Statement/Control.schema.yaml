@@ -1,5 +1,5 @@
 $import:
-  Statement: Statement
+  Statement: Statement/Statement
 
 $define:
   Control:
@@ -23,16 +23,16 @@ $define:
     Tag: string
 
   Call:
-    Call: string
+    调用 / Call: string
 
   Label:
-    Label: string
+    标签 / Label: string
 
   Goto:
-    Goto: string
+    跳转 / Goto: string
 
   Return:
-    Return: any
+    返回 / Return: any
 
   Nop:
     Nop:

@@ -1,10 +1,10 @@
 $import:
-  Control: Control
-  Item: Item
-  Act: Act
-  Talk: Talk
-  Board: Board
-  Value: Value
+  Control: Statement/Control
+  Item: Statement/Item
+  Act: Statement/Act
+  Talk: Statement/Talk
+  Board: Statement/Board
+  Value: Statement/Value
 
 $define:
   Statement:

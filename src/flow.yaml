@@ -6,33 +6,34 @@ main:
       id: one
       question: 1+1=
       options:
-        - case: 2
+        - case: "2"
           then:
             - Call: "++"
-        - case: 3
+        - case: "3"
 
   - Radio:
       id: two
       question: 2+2=
       options:
-        - case: 4
+        - case: "4"
           then:
             - Call: "++"
-        - case: 5
+        - case: "5"
 
   - Radio:
       id: three
       question: 3+3=
       options:
-        - case: 6
+        - case: "6"
           then:
             - Call: "++"
-        - case: 7
+        - case: "7"
 
   - Match:
-      - case: 3
+      - case: "3"
         then:
-          - Write: 都对了
+          - Write:
+              text: 都对了
       - case:
 
   - Say: 哈哈哈

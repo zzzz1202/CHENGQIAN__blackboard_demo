@@ -1,5 +1,5 @@
 $import:
-  Statement: Statement
+  Statement: Statement/Statement
 
 $dict:
   $union:

@@ -1,5 +1,5 @@
 $import:
-  Act: Act
+  Act: Statement/Act
 
 $define:
   Item:
@@ -9,15 +9,15 @@ $define:
       - $ref: Remove
 
   Modify:
-    Modify:
-      id: string
+    修改 / Modify:
+      标号 / id: string
       $dict: any
 
   Pointing:
-    Pointing:
+    高亮 / Pointing:
       $union:
         - string
         - null
 
   Remove:
-    Remove: string
+    移除 / Remove: string

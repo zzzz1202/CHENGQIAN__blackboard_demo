@@ -1,5 +1,5 @@
 $import:
-  Statement: Statement
+  Statement: Statement/Statement
 
 $define:
   Board:
@@ -11,22 +11,22 @@ $define:
       - $ref: Resize
 
   Clear:
-    Clear:
+    清除 / Clear:
       $enum:
         - left
         - right
         - all
 
   Title:
-    Title: string
+    标题 / Title: string
 
   LeftSide:
-    LeftSide:
+    左边 / LeftSide:
       $ref: Statement.Statements
 
   RightSide:
-    RightSide:
+    右边 / RightSide:
       $ref: Statement.Statements
 
   Resize:
-    Resize: number
+    调整 / Resize: number
