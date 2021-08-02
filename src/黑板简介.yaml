@@ -4,6 +4,9 @@ main:
   - Speak: 
       text: 你好
       url: https://static.cleword.cn/audios/66IbC4_x_41TuWMAe6m29.blob
+  - Speak:
+      text: 说点啥
+      url: https://static.cleword.cn/audios/P0Jxbb_1X1sofurV9dLGD.blob
     
   - Say: hello,欢迎进入blackboard（黑板）小课堂。
   - Say: 今天我们要使用"黑板"来介绍"黑板"这个新的课程产品。
