@@ -5,7 +5,10 @@
   "main": "目录",
   "input": "src",
   "output": "out",
-  "schema": "schema",
+  "schema": {
+    "url": "https://blackboard-modelling.cleword.cn/schema"
+  },
+
   "system": {
     "name": "Blackboard",
     "url": "https://blackboard.cleword.cn/#/system"
