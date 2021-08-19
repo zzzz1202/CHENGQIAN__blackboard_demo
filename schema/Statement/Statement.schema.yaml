@@ -1,0 +1,19 @@
+$import:
+  Control: Statement/Control
+  Item: Statement/Item
+  Act: Statement/Act
+  Talk: Statement/Talk
+  Board: Statement/Board
+  Value: Statement/Value
+$define:
+  Statement:
+    $union:
+      - $ref: Control.Control
+      - $ref: Item.Item
+      - $ref: Act.Act
+      - $ref: Talk.Talk
+      - $ref: Board.Board
+      - $ref: Value.Value
+  Statements:
+    $array:
+      $ref: Statement

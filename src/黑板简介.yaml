@@ -1,0 +1,285 @@
+$schema: Lesson
+
+main:
+  - Say: hello,欢迎进入blackboard（黑板）小课堂。
+  - Say: 今天我们要使用"黑板"来介绍"黑板"这个新的课程产品。
+  - Say: 你准备好了吗?
+
+  - Say: 你现在看到的👆这个空白的页面了吗？
+  - Say: 这个就是咱们这个黑板主要呈现学习内容的地方。
+  - Say: 我给你看个图吧！
+
+  - Draw:
+      url: https://res.pandateacher.com/DX4XYK4P1617930353560.png
+
+  - Say: 请你根据图片，在咱们这个黑板中找到相应的标记数字的板块。
+  - Say: 整个黑板包含了几大板块，分别是1目录块，2黑板主体，3对话框。
+  - Say: 你肯定疑惑了，为啥那个黑板中间有条线呢？现在看到的没有这条线。
+  - Say: 哈哈，这就是这块板的奇妙功能了，卖个关子，待会告诉你！
+  - Say: 我们现在就来介绍这块黑板主体的功能吧，我会采用“演示”法教学。
+
+  - Write:
+      text: 🤖 我是一块会说话的黑板！
+  - Write:
+      text: 🤖 你可以让我说话或者在我上面播放视频或图片。
+  - Radio:
+      id: xxx
+      question: 你想了解怎么做到的吗？
+      options:
+        - case: 想呀！
+          then:
+            - Write:
+                text: 🤖 现在我就把自己分成两块来教你。
+        - case: 你赶紧说吧！
+          then:
+            - Write:
+                text: 🤖 现在我就把自己分成两块来教你。
+
+  - Resize: 50
+  - Clear: all
+  - LeftSide:
+      - Write:
+          text: 🤖 如果你想在这里写字。你只需要敲右边👉代码。
+  - RightSide:
+      - Write:
+          style: border
+          text: "- Write: 如果你想在这里写字。你只需要敲右边👉代码。"
+
+  - LeftSide:
+      - Write:
+          text: 🤖 如果你想要出现一张图，比如👇这样。
+      - Draw:
+          url: https://res.pandateacher.com/VMMM6YI31617600889741.png
+      - Write:
+          text: 🤖 你需要敲右边右边代码。
+  - RightSide:
+      - Write:
+          style: border
+          text: "- Draw: https://res.pandateacher.com/VMMM6YI31617600889741.png"
+
+  - Resize: 70
+  - LeftSide:
+      - Write:
+          text: 🤖 刚刚演示的就是在黑板主体上编辑的功能。
+      - Write:
+          text: 🤖 Act是我的一个功能块，其中包含了4种子功能，分别是（文字、图片、视频、选择题）。
+      - Draw:
+          url: https://res.pandateacher.com/6O86N93V1617934095219.png
+
+  - Resize: 100
+
+  - Write:
+      text: 🤖 你一定很好奇，我怎么可以变身，忽大忽小的。
+  - Write:
+      text: 🤖 这又是我的另一个功能了—— Board功能块，可以用它实现变身。
+
+  - Together:
+      - Write:
+          text: 🤖 变身！
+      - Resize: 50
+  - LeftSide:
+      - Write:
+          text: 🤖 我怎么实现变身的呢？这就是Board功能块的作用。
+      - Write:
+          text: 🤖 现在你看到的我是分成了均等的两块黑板。
+      - Write:
+          text: 🤖 这个怎么实现的呢？请看右边👉
+  - RightSide:
+      - Write:
+          style: border
+          text: "- Resize: 50"
+
+  - LeftSide:
+      - Write:
+          text: 🤖 使用右边功能块，就能把我左右两边按照50%切分。
+      - Radio:
+          id: xx
+          question: 🤖 你觉得如果我要变成一整块，不切分了。那么这个代码中的数字应该写成什么呢？
+          options:
+            - case: "100"
+              then:
+                - Write:
+                    text: 答对了！
+            - case: "1"
+              then:
+                - Write:
+                    text: 不对哦，应该是100。
+            - case: "0"
+              then:
+                - Write:
+                    text: 啊，你要把我消灭吗？不对哦，应该是100。
+
+  - Resize: 70
+  - LeftSide:
+      - Write:
+          text: 🤖 哈哈，你看我现在大小又改变了。我只是这样改了一下数字。
+
+      - Write:
+          style: border
+          text: "- Resize: 70"
+
+      - Write:
+          text: 🤖 所以你可以任意调整数字，改变我的面积比例。
+      - Write:
+          text: 🤖 你一定会想，线下真实的黑板还有的一些功能我是不是也有呢？比如说擦除、更改、或强调某个字。
+      - Write:
+          text: 🤖 不要着急，我马上给你介绍。在Board功能块中就有擦除功能。
+      - Write:
+          text: 🤖 擦掉！
+      - Clear: left
+
+  - Resize: 50
+  - Write:
+      text: 🤖 嘿！我刚做了什么，让刚才左边的内容都不见了。
+  - Write:
+      text: 🤖 我使用了Board功能块的子功能——Clear。请看右边👉
+  - RightSide:
+      - Write:
+          style: border
+          text: "- Clear: left"
+
+  - LeftSide:
+      - Write:
+          text: 🤖 刚刚只是要擦除左边黑板，如果你想擦除所有及擦除右边黑板，应该怎么写呢？
+      - Draw:
+          url: https://res.pandateacher.com/3FO8PAKG1617936869953.png
+      - Write:
+          text: 🤖 除了调整黑板比例，擦除黑板内容之外，还有一个不容易意识到的子功能。
+      - Write:
+          text: 🤖 切分黑板之后，需要在左右两边分别编辑怎么办呢？
+      - Write:
+          text: 🤖 请看右边👉
+  - RightSide:
+      - Draw:
+          url: https://res.pandateacher.com/ZZBX198U1617937754325.png
+
+  - Resize: 100
+  - LeftSide:
+      - Write:
+          text: 🤖 关于Board功能我就介绍完了，小结一下吧！
+
+  - Write:
+      id: aaa
+      text: 调整黑板大小，使用Resize子功能。
+  - Modify:
+      id: aaa
+      text: 擦除黑板内容，使用Clear子功能。
+  - Modify:
+      id: aaa
+      text: 左右编辑，使用LeftSide与RightSide两个子功能。
+
+  - LeftSide:
+      - Write:
+          text: 🤖 再来看看一张图。
+      - Draw:
+          url: https://res.pandateacher.com/DE1XK9UU1617938881434.png
+
+  - Write:
+      text: 🤖  嘿嘿，不经意间我又露了一手。
+  - Write:
+      text: 🤖  你发现了吗，我在小结Board功能时，那些文字在不断调整变化。
+  - Write:
+      text: 🤖  接下来我就要介绍Item功能块了。
+  - Write:
+      text: 🤖  Item功能块可以称之为—— 调整黑板内容功能。
+  - Write:
+      text: 🤖  比如你想擦除一句话、想要高亮一个字、变化原有的文字内容，都要用上Item。
+
+  - Resize: 100
+  - LeftSide:
+      - Write:
+          text: 🤖 我想要高亮这句话。
+
+      - Write:
+          id: bbb
+          text: 🤖 我想要高亮这句话。
+      - Pointing: bbb
+  - Write:
+      text: 🤖 我是如何实现的呢，请看右边代码👉
+
+  - Resize: 50
+  - RightSide:
+      - Draw:
+          url: https://res.pandateacher.com/8SRI4OQT1617939730331.png
+  - LeftSide:
+      - Write:
+          text: 🤖 其中Define是定义，不论是在高亮、还是改变某个内容都需要用上。
+      - Write:
+          text: 🤖 接下来我来展示一下改变某个内容吧！
+
+      - Write:
+          id: ccc
+          text: 👶🏻 1+1=3
+      - Modify:
+          id: ccc
+          text: 👶🏻 1+1=2
+      - Modify:
+          id: ccc
+          text: 👧🏻 1+1+1=3
+
+  - LeftSide:
+      - Write:
+          text: 🤖 刚刚这个功能怎么实现的呢？请看右边代码👉
+  - RightSide:
+      - Draw:
+          url: https://res.pandateacher.com/VTJRSZC51617940527442.png
+
+  - Resize: 100
+  - Write:
+      text: 🤖 我们刚刚已经介绍了好几个功能，比如Act（编辑内容）、Board（调整黑板）、Item（调试内容）。
+  - Write:
+      text: 🤖 那最后我们再来介绍一个，还记得黑板的3号位置吗？
+  - Draw:
+      url: https://res.pandateacher.com/DX4XYK4P1617930353560.png
+  - Write:
+      text: 🤖 它是Talk功能，即可以呈现文字，像是黑板的一个画外音。
+  - Write:
+      text: 🤖 但我不咋喜欢这个功能，如果它能在不使用时隐藏起来就好了。
+  - Write:
+      text: 🤖 现在我给你演示一下这个功能代码吧。
+
+  - Say: hello hello 我是画外音。
+  - Say: 你看看上图，我的原形吧！
+
+  - Draw:
+      url: https://res.pandateacher.com/ODDCDENE1617945017513.png
+  - Write:
+      text: 🤖 最后感谢我的设计师——王嘉兴，把我创造出来。
+  - Write:
+      text: 🤖 虽然他写的介绍文档不是很好读，哈哈~
+  - Write:
+      text: 🤖 最后总结一下今天我的自我介绍吧！
+
+  - Resize: 50
+  - Together:
+      - LeftSide:
+          - Write:
+              text: 🤖 Act编辑内容功能块。
+      - RightSide:
+          - Draw:
+              url: https://res.pandateacher.com/6O86N93V1617934095219.png
+  - Together:
+      - LeftSide:
+          - Write:
+              text: 🤖 Board调整黑板功能块。
+      - RightSide:
+          - Draw:
+              url: https://res.pandateacher.com/DE1XK9UU1617938881434.png
+  - Together:
+      - LeftSide:
+          - Write:
+              text: 🤖 Item调试内容块。
+      - RightSide:
+          - Draw:
+              url: https://res.pandateacher.com/VTJRSZC51617940527442.png
+          - Draw:
+              url: https://res.pandateacher.com/8SRI4OQT1617939730331.png
+  - Together:
+      - LeftSide:
+          - Write:
+              text: 🤖 Talk画外音功能块。
+      - RightSide:
+          - Draw:
+              url: https://res.pandateacher.com/ODDCDENE1617945017513.png
+  - Write:
+      text: 🤖 今天都到此结束啦，撒哟啦啦~

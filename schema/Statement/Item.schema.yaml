@@ -1,0 +1,19 @@
+$import:
+  Act: Statement/Act
+$define:
+  Item:
+    $union:
+      - $ref: Modify
+      - $ref: Pointing
+      - $ref: Remove
+  Modify:
+    修改 / Modify:
+      标号 / id: string
+      $dict: any
+  Pointing:
+    高亮 / Pointing:
+      $union:
+        - string
+        - null
+  Remove:
+    移除 / Remove: string

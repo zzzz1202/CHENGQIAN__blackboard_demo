@@ -1,0 +1,29 @@
+$import:
+  Item: Statement/Item
+  Act: Statement/Act
+  Statement: Statement/Statement
+$define:
+  Talk:
+    $union:
+      - $ref: Say
+      - $ref: Reply
+      - $ref: Together
+      - $ref: Speak
+  Say:
+    说 / Say: string
+  Reply:
+    回答 / Reply:
+      标号 / id: string
+      问题 / question: string
+      选项 / options:
+        $array:
+          case: string
+          then?:
+            $ref: Statement.Statements
+  Together:
+    同时 / Together:
+      $ref: Statement.Statements
+  Speak:
+    语音 / Speak:
+      地址 / url: uri
+      文本 / text: string

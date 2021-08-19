@@ -1,0 +1,10 @@
+$schema: Catalog
+
+book_name: 测试
+
+chapter:
+  - handbook
+  - flow
+  - fact
+  - 黑板简介
+  - test

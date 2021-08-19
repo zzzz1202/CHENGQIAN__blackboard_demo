@@ -1,0 +1,10 @@
+$import:
+  Statement: Statement/Statement
+$dict:
+  $union:
+    - $ref: Statement.Statements
+    - $dict: string
+    - string
+    - number
+    - boolean
+    - null
