@@ -1,11 +1,14 @@
 {
   "name": "blackboard模版",
   "description": "快速开始",
-  "version": "v0.0.1",
+  "version": "0.0.1",
   "main": "目录",
   "input": "src",
   "output": "out",
-  "schema": "schema",
+  "cover": "https://static.cleword.cn/images/InZiGbliCs13A6B-aMvqJ.png",
+  "schema": {
+    "url": "https://blackboard-modelling.cleword.cn/schema"
+  },
   "system": {
     "name": "Blackboard",
     "url": "https://blackboard.cleword.cn/#/system"
