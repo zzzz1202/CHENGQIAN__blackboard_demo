@@ -1,8 +1,8 @@
 $schema: Catalog
 
-book_name: 测试
+书名: 测试
 
-chapter:
+章节:
   - handbook
   - flow
   - fact
