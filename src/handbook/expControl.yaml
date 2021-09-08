@@ -1,0 +1,18 @@
+$schema: Lesson
+
+课堂:
+  内容:
+    - Say: 第五类 Control 有 3 种， 分别是 (label), (goto), (call)
+    - Write:
+        text: $Katex Control = \begin{cases} (label) \\ (goto) \\ (call) \end{cases}
+
+    # label 定义标签， goto 跳到标签
+    - (goto): z
+    - Write:
+        text: 不可达
+    - (label): z
+    - Write:
+        text: zzzzzzzz
+
+    # call 调用函数
+    - (call): handbook/func
