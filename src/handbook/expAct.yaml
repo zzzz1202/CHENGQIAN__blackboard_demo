@@ -1,0 +1,38 @@
+$schema: Lesson
+
+课堂:
+  内容:
+    - Say: 第一类 Act 有 5 种， 分别是 Write, Draw, Video, Radio
+    - Write:
+        text: $Katex Act = \begin{cases} Write \\ Draw \\ Video \\ Radio \end{cases}
+
+    - Write:
+        text: (要写的内容)
+
+    # Write， Draw, Video, Radio 都可以带 id 进行修改，高亮，删除
+    - Write:
+        id: x
+        text: xxxx
+
+    - Draw:
+        url: https://res.pandateacher.com/cfxy-19-2019626204216.png
+    - Video:
+        url: https://res.pandateacher.com/1Q9ZSWCT1621318980448.21
+
+    - Radio:
+        id: one
+        question: "1+1="
+        options:
+          - "2"
+          - "3"
+
+    - (match):
+        - pattern: "2"
+          contents:
+            - Write:
+                text: 对了
+
+        - pattern: "3"
+          contents:
+            - Write:
+                text: 不对

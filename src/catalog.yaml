@@ -1,0 +1,7 @@
+$schema: Catalog
+
+书名: 测试
+
+章节:
+  - handbook
+  - test

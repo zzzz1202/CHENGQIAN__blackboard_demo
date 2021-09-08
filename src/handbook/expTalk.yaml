@@ -1,0 +1,27 @@
+$schema: Lesson
+
+课堂:
+  内容:
+    - Say: 第三类 Talk 有 3 种， 分别是 Say, Reply
+    - Write:
+        text: $Katex Talk = \begin{cases} Say \\ Reply \\ Together  \end{cases}
+
+    - Say: (要说的话)
+
+    # 学员选择回答分支
+    - Reply:
+        question: "1+1="
+        options:
+          - "2"
+          - "3"
+
+    - (match):
+        - pattern: "2"
+          contents:
+            - Write:
+                text: 对了
+
+        - pattern: "3"
+          contents:
+            - Write:
+                text: 不对
