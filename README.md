@@ -93,10 +93,10 @@ $schema: Lesson
 ```
 
 ```yaml
-- Side: left
+- 切换: left
 # 在黑板左边书写
 
-- Side: right
+- 切换: right
 # 在黑板左边书写
 ```
 
