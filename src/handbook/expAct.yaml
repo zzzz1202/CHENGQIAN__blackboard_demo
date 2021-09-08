@@ -2,37 +2,36 @@ $schema: Lesson
 
 课堂:
   内容:
-    - Say: 第一类 Act 有 5 种， 分别是 Write, Draw, Video, Radio
-    - Write:
-        text: $Katex Act = \begin{cases} Write \\ Draw \\ Video \\ Radio \end{cases}
+    - 说: 第一类 Act 有 5 种， 分别是 写, 画, 视频, 单选
+    - 写:
+        文本: $Katex Act = \begin{cases} 写 \\ 画 \\ 视频 \\ 单选 \end{cases}
 
-    - Write:
-        text: (要写的内容)
+    - 写:
+        文本: (要写的内容)
 
-    # Write， Draw, Video, Radio 都可以带 id 进行修改，高亮，删除
-    - Write:
-        id: x
-        text: xxxx
+    # 写， 画, 视频, 单选 都可以带 标号 进行修改，高亮，删除
+    - 写:
+        标号: x
+        文本: xxxx
 
-    - Draw:
-        url: https://res.pandateacher.com/cfxy-19-2019626204216.png
-    - Video:
-        url: https://res.pandateacher.com/1Q9ZSWCT1621318980448.21
+    - 画:
+        地址: https://res.pandateacher.com/cfxy-19-2019626204216.png
+    - 视频:
+        地址: https://res.pandateacher.com/1Q9ZSWCT1621318980448.21
 
-    - Radio:
-        id: one
-        question: "1+1="
-        options:
+    - 单选:
+        问题: "1+1="
+        选项:
           - "2"
           - "3"
 
-    - (match):
-        - pattern: "2"
-          contents:
-            - Write:
-                text: 对了
+    - 匹配:
+        - 模式: "2"
+          内容:
+            - 写:
+                文本: 对了
 
-        - pattern: "3"
-          contents:
-            - Write:
-                text: 不对
+        - 模式: "3"
+          内容:
+            - 写:
+                文本: 不对

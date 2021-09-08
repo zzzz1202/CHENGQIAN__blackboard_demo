@@ -2,28 +2,28 @@ $schema: Lesson
 
 课堂:
   内容:
-    - Say: 第二类 Board 有 5 种， 分别是 Clear, Resize, Side
-    - Write:
-        text: $Katex Board = \begin{cases} Clear \\ Title \\ Resize \\ LeftSide \\ RightSide \end{cases}
+    - 说: 第二类 Board 有 5 种， 分别是 清除, 调整, S标号e
+    - 写:
+        文本: $Katex Board = \begin{cases} 清除 \\ Title \\ 调整 \\ LeftS标号e \\ RightS标号e \end{cases}
 
     # 把要写的内容写在右边
-    - Side: right
+    - 切换: right
     # 设置左边占30%
-    - Resize: 30
+    - 调整: 30
 
-    - Write:
-        text: right
-    - Draw:
-        url: https://res.pandateacher.com/cfxy-19-2019626204216.png
+    - 写:
+        文本: right
+    - 画:
+        地址: https://res.pandateacher.com/cfxy-19-2019626204216.png
 
-    - Side: left
+    - 切换: left
     # 设置左边占70%
-    - Resize: 70
-    - Write:
-        text: left
-    - Draw:
-        url: https://res.pandateacher.com/cfxy-19-2019626204216.png
+    - 调整: 70
+    - 写:
+        文本: left
+    - 画:
+        地址: https://res.pandateacher.com/cfxy-19-2019626204216.png
 
-    # 清除黑板右边， Clear: left清除左边， Clear: all清除全部
-    - Clear: right
-    - Resize: 100
+    # 清除黑板右边， 清除: left清除左边， 清除: all清除全部
+    - 清除: right
+    - 调整: 100

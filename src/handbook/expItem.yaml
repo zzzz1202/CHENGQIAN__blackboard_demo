@@ -2,21 +2,21 @@ $schema: Lesson
 
 课堂:
   内容:
-    - Say: 第四类  有 3 种， 分别是 Modify, Pointing, Remove
-    - Write:
-        text: $Katex Item = \begin{cases} Modify \\  Pointing \\ Remove \end{cases}
+    - 说: 第四类  有 3 种， 分别是 修改, 高亮, 移除
+    - 写:
+        文本: $Katex Item = \begin{cases} 修改 \\  高亮 \\ 移除 \end{cases}
 
-    # 给 Write, Draw, Video 的内容定义 id
-    - Write:
-        id: aaa
-        text: xxxxxx
+    # 给 写, 画, 视频 的内容定义 标号
+    - 写:
+        标号: aaa
+        文本: xxxxxx
 
-    - Modify:
-        id: aaa
-        text: yyyyy
+    - 修改:
+        标号: aaa
+        文本: yyyyy
 
     # 高亮一个内容
-    - Pointing: aaa
+    - 高亮: aaa
 
     # 删除一个内容
-    - Remove: aaa
+    - 移除: aaa

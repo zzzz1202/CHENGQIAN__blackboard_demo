@@ -1,22 +1,22 @@
 $schema: Lesson
 
 Lesson:
-  contents:
-    - Say: $Katex 斜率是 \frac{\sqrt{2}}{大M}
-    - Say: hello
-    - Write:
-        id: format
-        text: $Katex 斜率是 \frac{\sqrt{2}}{大M}
+  内容:
+    - 说: $Katex 斜率是 \frac{\sqrt{2}}{大M}
+    - 说: hello
+    - 写:
+        标号: format
+        文本: $Katex 斜率是 \frac{\sqrt{2}}{大M}
 
-    - Pointing: format
+    - 高亮: format
 
-    - Write:
-        id: bbb
-        text: 🤖 我想要高亮这句话。
-    - Pointing: bbb
+    - 写:
+        标号: bbb
+        文本: 🤖 我想要高亮这句话。
+    - 高亮: bbb
 
-    - Draw:
-        id: pic
-        url: https://lh3.googleusercontent.com/ogw/ADea4I49fKfsZZiR_4hXnFtcMWJ53ks_XP2EUhW_9Hpn=s32-c-mo
+    - 画:
+        标号: pic
+        地址: https://lh3.googleusercontent.com/ogw/ADea4I49fKfsZZiR_4hXnFtcMWJ53ks_XP2EUhW_9Hpn=s32-c-mo
 
-    - Pointing: pic
+    - 高亮: pic

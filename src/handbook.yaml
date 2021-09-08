@@ -3,12 +3,12 @@ $schema: Lesson
 课堂:
   标题: 黑板的使用方法
   内容:
-    - Say: blackboard 的语句分成 5 类，分别是 Act, Board, Talk, Item, Control
-    - Write:
-        text: $Katex Stmt = \begin{cases} Act \\ Board \\ Talk \\ Item \\ Control   \end{cases}
+    - 说: blackboard 的语句分成 5 类，分别是 Act, Board, Talk, Item, Control
+    - 写:
+        文本: $Katex Stmt = \begin{cases} Act \\ Board \\ Talk \\ Item \\ Control   \end{cases}
 
-    - (call): handbook/expAct
-    - (call): handbook/expBoard
-    - (call): handbook/expTalk
-    - (call): handbook/expItem
-    - (call): handbook/expControl
+    - 调用: handbook/expAct
+    - 调用: handbook/expBoard
+    - 调用: handbook/expTalk
+    - 调用: handbook/expItem
+    - 调用: handbook/expControl
