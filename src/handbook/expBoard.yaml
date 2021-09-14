@@ -2,9 +2,9 @@ $schema: Lesson
 
 课堂:
   内容:
-    - 说: 第二类 Board 有 5 种， 分别是 清除, 调整, S标号e
+    - 说: 第二类 Board 有 3 种， 分别是 清除, 调整, 切换
     - 写:
-        文本: $Katex Board = \begin{cases} 清除 \\ Title \\ 调整 \\ LeftS标号e \\ RightS标号e \end{cases}
+        文本: $Katex Board = \begin{cases} 清除 \\ 调整 \\ 切换 \end{cases}
 
     # 把要写的内容写在右边
     - 切换: right

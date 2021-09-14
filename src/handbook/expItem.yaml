@@ -2,18 +2,14 @@ $schema: Lesson
 
 课堂:
   内容:
-    - 说: 第四类  有 3 种， 分别是 修改, 高亮, 移除
+    - 说: 第四类  有 2 种， 分别是 高亮, 移除
     - 写:
-        文本: $Katex Item = \begin{cases} 修改 \\  高亮 \\ 移除 \end{cases}
+        文本: $Katex Item = \begin{cases}  高亮 \\ 移除 \end{cases}
 
     # 给 写, 画, 视频 的内容定义 标号
     - 写:
         标号: aaa
         文本: xxxxxx
-
-    - 修改:
-        标号: aaa
-        文本: yyyyy
 
     # 高亮一个内容
     - 高亮: aaa

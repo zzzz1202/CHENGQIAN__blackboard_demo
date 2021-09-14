@@ -2,9 +2,9 @@ $schema: Lesson
 
 课堂:
   内容:
-    - 说: 第三类 Talk 有 3 种， 分别是 说, 回答
+    - 说: 第三类 Talk 有 3 种， 分别是 说, 回答, 语音
     - 写:
-        文本: $Katex Talk = \begin{cases} 说 \\ 回答 \\ Together  \end{cases}
+        文本: $Katex Talk = \begin{cases} 说 \\ 回答 \\ 语音  \end{cases}
 
     - 说: (要说的话)
 
@@ -25,3 +25,7 @@ $schema: Lesson
           内容:
             - 写:
                 文本: 不对
+
+    - 语音:
+        地址: https://gw.alipayobjects.com/os/bmw-prod/0574ee2e-f494-45a5-820f-63aee583045a.wav?spm=a2c4g.11186623.0.0.25b2241fGN3qJi&file=0574ee2e-f494-45a5-820f-63aee583045a.wav
+        文本: 北京的天气
