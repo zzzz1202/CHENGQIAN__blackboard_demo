@@ -2,5 +2,5 @@ $schema: Lesson
 
 课堂:
   内容:
-    - Write:
-        text: 调用了 func
+    - 写:
+        文本: 调用了 func

@@ -1,22 +1,8 @@
 $schema: Lesson
 
-Lesson:
-  contents:
-    - Say: $Katex 斜率是 \frac{\sqrt{2}}{大M}
-    - Say: hello
-    - Write:
-        id: format
-        text: $Katex 斜率是 \frac{\sqrt{2}}{大M}
-
-    - Pointing: format
-
-    - Write:
-        id: bbb
-        text: 🤖 我想要高亮这句话。
-    - Pointing: bbb
-
-    - Draw:
-        id: pic
-        url: https://lh3.googleusercontent.com/ogw/ADea4I49fKfsZZiR_4hXnFtcMWJ53ks_XP2EUhW_9Hpn=s32-c-mo
-
-    - Pointing: pic
+课堂:
+  标题: 黑板测试
+  内容:
+    - 写:
+        文本: 在这里写下第一句话
+    - 说: 试试用黑板写一节课吧

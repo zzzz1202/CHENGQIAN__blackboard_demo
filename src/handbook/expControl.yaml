@@ -2,17 +2,29 @@ $schema: Lesson
 
 课堂:
   内容:
-    - Say: 第五类 Control 有 3 种， 分别是 (label), (goto), (call)
-    - Write:
-        text: $Katex Control = \begin{cases} (label) \\ (goto) \\ (call) \end{cases}
+    - 说: 第五类 Control 有 7 种， 分别是 标签, 转到, 调用, 跳转， 匹配， 压栈， 出栈
+    - 写:
+        文本: $Katex Control = \begin{cases} 标签 \\ 转到 \\ 调用 \\ 跳转 \\ 匹配 \\ 压栈 \\ 出栈 \end{cases}
 
     # label 定义标签， goto 跳到标签
-    - (goto): z
-    - Write:
-        text: 不可达
-    - (label): z
-    - Write:
-        text: zzzzzzzz
+    - 转到: z
+    - 说: 不可达
+    - 标签: z
+    - 写:
+        文本: zzzzzzzz
 
     # call 调用函数
-    - (call): handbook/func
+    - 调用: handbook/func
+
+    - 压栈: 5
+    - 出栈: n
+    - 压栈: ${n}
+    - 匹配:
+        - 模式: 5
+          内容:
+            - 说: 栈顶的值等于 5
+        - 内容:
+            - 说: 栈顶的值不等于 5
+
+    - 跳转: handbook/func
+    - 说: 不可达
